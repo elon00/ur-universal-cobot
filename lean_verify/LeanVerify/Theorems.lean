@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms ur_universal_cobot_reentrancy_blocked
+#print axioms ur_universal_cobot_underpaid_rejected
+#print axioms ur_universal_cobot_zero_owner_rejected
+#print axioms ur_universal_cobot_mint_preserves_cap
+#print axioms ur_universal_cobot_mint_conserves_supply_diff
+end LeanVerify
